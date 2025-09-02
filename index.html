@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prathmesh Yadav — Portfolio</title>
+  <meta name="description" content="Graphic Designer • Photographer • Editor — Portfolio of Prathmesh Yadav" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="nav">
+    <div><b>Prathmesh</b> <span class="accent">Yadav</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Portfolio</a>
+      <a href="#contact">Contact</a>
+      <button id="toggle-mode">🌙</button>
+    </div>
+    <div class="progress-bar"></div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="section hero" id="home">
+    <div class="overlay"></div>
+    <div class="content">
+      <h1>Hi, I'm <span class="accent">Prathmesh</span></h1>
+      <h2><span class="typing" id="typing"></span></h2>
+      <p>I’m a <b>Graphic Designer</b>, <b>Photographer</b>, and <b>Editor</b>. I create visuals that blend creativity with storytelling.</p>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="overlay"></div>
+    <div class="content">
+      <h2>About Me</h2>
+      <p>Passionate about turning ideas into impactful designs and photographs. Skilled at crafting digital and print visuals, capturing moments, and editing them into lasting stories.</p>
+      <!-- Replace resume.pdf with your actual CV file -->
+      <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section services" id="services">
+    <div class="overlay"></div>
+    <div class="content">
+      <h2>Services</h2>
+      <div class="services-grid">
+        <div class="card">🎨 Graphic Design<br><small>Logos, branding, posters, social media</small></div>
+        <div class="card">📸 Photography<br><small>Portraits, product, events</small></div>
+        <div class="card">✂️ Editing<br><small>Photo retouching, video editing</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <div class="overlay"></div>
+    <div class="content">
+      <h2>Skills</h2>
+      <p>Adobe Photoshop • Illustrator • Lightroom • Premiere Pro • Figma • HTML & CSS</p>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="section work" id="work">
+    <div class="overlay"></div>
+    <div class="content">
+      <h2>Portfolio</h2>
+      <p>Here are some of my works in graphic design, photography, and editing.</p>
+      <div class="gallery">
+        <!-- Replace placeholder.jpg with your actual project images -->
+        <a href="images/work1.jpg" class="gallery-item"><img src="images/work1.jpg" alt="Project 1"></a>
+        <a href="images/work2.jpg" class="gallery-item"><img src="images/work2.jpg" alt="Project 2"></a>
+        <a href="images/work3.jpg" class="gallery-item"><img src="images/work3.jpg" alt="Project 3"></a>
+        <a href="images/work4.jpg" class="gallery-item"><img src="images/work4.jpg" alt="Project 4"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="overlay"></div>
+    <div class="content">
+      <h2>Contact Me</h2>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="socials">
+        <!-- Replace with your actual profiles -->
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a> • 
+        <a href="https://www.behance.net/" target="_blank">Behance</a> • 
+        <a href="https://dribbble.com/" target="_blank">Dribbble</a> • 
+        <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
